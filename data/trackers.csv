@@ -1,0 +1,6 @@
+name,modules_in_portrait,strings_per_tracker,module_orientation,tilt_range_deg
+NEXTracker_NX-Horizon,1,1,portrait,60
+NEXTracker_NX-Gemini,2,2,portrait,60
+Array_Technologies_DuraTrack,1,1,portrait,52
+GameChange_Genius_Tracker,1,1,portrait,60
+Arctech_SkySmart_II,1,1,portrait,55

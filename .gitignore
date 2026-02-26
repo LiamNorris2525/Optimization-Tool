@@ -1,0 +1,13 @@
+output/
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+.eggs/
+*.xlsx
+*.csv
+!data/*.csv
+!config/*.yaml
+.env
+.claude/

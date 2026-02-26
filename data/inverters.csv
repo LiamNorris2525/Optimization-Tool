@@ -1,0 +1,7 @@
+name,manufacturer,pac_max_kw,vdc_max,vdc_mppt_min,vdc_mppt_max,idc_max,num_mppt
+SMA_SHP-150-US-20,SMA,150,1500,860,1325,177,12
+SMA_SHP-175-US-20,SMA,175,1500,860,1325,206,12
+Power_Electronics_HEC-3150-US,Power Electronics,3150,1500,860,1450,3700,24
+Sungrow_SG350HX-US,Sungrow,350,1500,860,1300,412,12
+TMEIC_Solar_Ware_Samurai_5600,TMEIC,5600,1500,860,1450,6600,24
+EPC_Power_EPB-5000,EPC Power,5000,1500,860,1425,5900,24

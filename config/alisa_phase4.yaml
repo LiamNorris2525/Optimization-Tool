@@ -1,0 +1,90 @@
+# Alisa Phase 4 — 500 MW AC site
+# Matches the PV Op Tool 3.5 Excel configuration
+
+name: "Alisa Phase 4"
+
+design:
+  poi_ac_limit_mw: 500
+  dc_ac_ratio: 1.40
+  module: "LONGi_LR5-72HBD-575M"
+  inverter: "SMA_SHP-150-US-20"
+  tracker: "NEXTracker_NX-Horizon"
+  max_system_voltage: 1500
+  # modules_per_string_override: 28
+
+parcels:
+  - id: "P1"
+    acres: 500
+    setback_ft: 50
+  - id: "P2"
+    acres: 480
+    setback_ft: 50
+  - id: "P3"
+    acres: 350
+    setback_ft: 50
+  - id: "P4"
+    acres: 420
+    setback_ft: 50
+  - id: "P5"
+    acres: 300
+    setback_ft: 50
+  - id: "P6"
+    acres: 280
+    setback_ft: 50
+  - id: "P7"
+    acres: 260
+    setback_ft: 50
+  - id: "P8"
+    acres: 310
+    setback_ft: 50
+  - id: "P9"
+    acres: 240
+    setback_ft: 50
+  - id: "P10"
+    acres: 200
+    setback_ft: 50
+  - id: "P11"
+    acres: 380
+    setback_ft: 50
+  - id: "P12"
+    acres: 290
+    setback_ft: 50
+  - id: "P13"
+    acres: 270
+    setback_ft: 50
+  - id: "P14"
+    acres: 320
+    setback_ft: 50
+
+sensitivity:
+  pitch_range_ft: [18, 20, 22, 24, 26, 28, 30, 32, 34, 36, 38]
+  max_parcel_acres: 320
+
+weather:
+  latitude: 40.155
+  longitude: -104.125
+  elevation_m: 1423
+  timezone_offset: -7
+  thermal_a: -3.47
+  thermal_b: -0.0594
+  delta_tm_tc: 3.0
+  ref_temp_c: 25.0
+  # file_path: "path/to/alisa_weather.csv"
+
+capex:
+  epc_base_per_wdc: 0.12
+  module_per_wdc: 0.22
+  inverter_per_wdc: 0.04
+  tracker_per_wdc: 0.08
+  bos_per_wdc: 0.06
+  interconnect_cost: 12000000
+  domestic_content_eligible: false
+  ira_bonus_pct: 10
+  sales_tax_pct: 0
+  contingency_pct: 5
+  dev_fee_pct: 3
+
+degradation:
+  annual_rate_pct: 0.50
+  first_year_degradation_pct: 2.0
+  projection_years: 40
